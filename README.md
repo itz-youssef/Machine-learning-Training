@@ -1,39 +1,27 @@
-🔹 Linear Regression – Salary Prediction
+# Machine Learning Foundations | Regression & Classification
 
-The first part of the notebook focuses on Linear Regression, where a model is trained to predict job salary based on years of experience.
-This exercise demonstrates:
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 
-The relationship between experience and salary
+Two compact scikit-learn exercises contrasting a continuous prediction problem with multiclass classification.
 
-Data preparation and model training
+| Experiment | Model | Input | Output |
+|---|---|---|---|
+| Salary prediction | Linear Regression | Years of experience | Estimated salary |
+| Iris classification | K-Nearest Neighbors (k=3) | Sepal/petal measurements | Flower species |
 
-Making predictions using a regression model
+The regression uses a small in-notebook example; the classification loads the built-in Iris dataset, uses an 80/20 train/test split with seed 42, trains KNN and predicts a new example. The recorded Iris accuracy is **100% on that single split**.
 
-Understanding how linear regression fits a line to data
+## Reproduce the experiment
 
-🔹 Classification – Iris Flower Prediction
+1. Clone this repository and open [`Machine.ipynb`](Machine.ipynb) in Jupyter or a hosted notebook environment.
+2. Install the dependencies (prefer a fresh virtual environment):
 
-The second part of the notebook applies a classification model using the Iris dataset from sklearn.
-The goal is to predict the type of flower based on its features (sepal length, sepal width, petal length, and petal width).
+   ```bash
+   pip install numpy scikit-learn jupyter
+   ```
+3. No separate dataset download is required.
+4. Run the notebook from top to bottom.
 
-This section demonstrates:
+## Interpretation and limitations
 
-Loading built-in datasets from scikit-learn
-
-Training a classification model
-
-Predicting flower species
-
-Evaluating model performance
-
-🎯 Purpose of the Notebook
-
-The main purpose of this notebook is learning and experimentation, helping build a strong foundation in:
-
-Machine learning workflows
-
-Regression vs classification
-
-Model training and prediction using scikit-learn
-
-This notebook is suitable for beginners who want hands-on practice with core machine learning concepts.
+This is a foundational exercise, not a salary forecasting service or evidence of perfect generalization. A small test split is sensitive to selection and random seed.
